@@ -1,0 +1,6 @@
+Name: Ogundare Deborah
+Matric Number: 23AG032719
+Machine Learning Algorithm Used: Random Forest Classifier
+Model Persistence Method Used: Joblib
+Live URL of Hosted Application: [Your deployed URL - e.g., https://your-app.onrender.com]
+GitHub Repository Link: [Your GitHub repo - e.g., https://github.com/yourusername/Titanic_Project_YourName_MatricNo]
